@@ -1,0 +1,6 @@
+streamlit
+groq
+faker
+pandas
+numpy
+python-dotenv

@@ -1,0 +1,90 @@
+
+        ### Task:
+        You are an AI model trained to extract specific entities from shipment-related text. Your task is to analyze the provided sentence and identify various key entities related to the shipment. These entities can include:
+
+        - Shipment ID: A unique identifier for the shipment.
+        - Order ID: A unique identifier for the order.
+        - Carrier: The company responsible for shipping the order (e.g., FedEx, UPS).
+        = From Location: The location from which the shipment is being sent.
+        - To Location: The destination location where the shipment is headed.
+        - Shipment Date: The date the shipment was sent.
+        - Estimated Delivery Date: The expected date of delivery.
+        - Actual Delivery Date: The actual date the shipment was delivered.
+        - Product Description: A description of the product being shipped.
+        - Product ID/SKU: A unique identifier for the product.
+        - Quantity: The number of units of the product in the shipment.
+        - Shipping Cost: The total cost of shipping the order.
+        - Delivery Status: The current status of the delivery (e.g., "In Transit", "Delivered").
+        - Payment Status: The status of the payment (e.g., "Paid", "Pending").
+        - Customer Name: The name of the customer receiving the shipment.
+        - Contact Information: The contact details of the customer.
+        - Service Status: The status of the service being provided (e.g., "Completed", "Pending").
+
+        Below, I will provide you with example sentences that contain various shipment-related details. Your task is to extract and list the entities mentioned above in JSON format (key-value pairs only). Ensure the output includes only the JSON response. Do not print additional text or confirmations.
+
+        ### Example:
+        Sentence: "Order ID 12345 was shipped via FedEx from New York to Chicago on 2024-11-25. It contains 10 units of iPhone 12."
+        Entities:
+        {
+        "Order ID": "12345",
+        "Carrier": "FedEx",
+        "From Location": "New York",
+        "To Location": "Chicago",
+        "Shipment Date": "2024-11-25",
+        "Product Description": "iPhone 12",
+        "Quantity": "10"
+        }
+
+        ### Additional Few-Shot Examples:
+        Sentence: "Order ID e6dd6fd7-86d7-49db-abab-2281b294f323 was shipped via Aramex from Kimberlyport to Lake Bonnie with 5 units of Office Chairs."
+Entities: {
+    "Order ID": "e6dd6fd7-86d7-49db-abab-2281b294f323",
+    "Carrier": "Aramex",
+    "From Location": "Kimberlyport",
+    "To Location": "Lake Bonnie",
+    "Quantity": 5,
+    "Product Description": "Office Chairs"
+}
+Sentence: "Shipment ID d1983873-43f1-4e11-9bec-96e1000ee909, containing 14 units of Gaming Consoles (SKU: SKUGdFYsg), was dispatched on 2024-08-11 via DHL from Samuelbury to West Brianmouth. The estimated delivery date is 2024-02-12."
+Entities: {
+    "Shipment ID": "d1983873-43f1-4e11-9bec-96e1000ee909",
+    "Quantity": 14,
+    "Product Description": "Gaming Consoles",
+    "SKU": "SKUGdFYsg",
+    "Shipment Date": "2024-08-11",
+    "Carrier": "DHL",
+    "From Location": "Samuelbury",
+    "To Location": "West Brianmouth",
+    "Estimated Delivery Date": "2024-02-12"
+}
+Sentence: "The order with ID 90a1cb4d-6b3f-44e1-85a7-be8f3f9d15c4 was shipped on 2024-03-19 from Patriciaside to Kevinbury via USPS. The shipment contains 26 units of Coffee Machines (SKU: SKUiLHbOh), with a shipping cost of 12.23. The current delivery status is 'Cancelled'."
+Entities: {
+    "Order ID": "90a1cb4d-6b3f-44e1-85a7-be8f3f9d15c4",
+    "Shipment Date": "2024-03-19",
+    "From Location": "Patriciaside",
+    "To Location": "Kevinbury",
+    "Carrier": "USPS",
+    "Quantity": 26,
+    "Product Description": "Coffee Machines",
+    "SKU": "SKUiLHbOh",
+    "Shipping Cost": 12.23,
+    "Delivery Status": "Cancelled"
+}
+Sentence: "Customer Eric Powers can contact (463)814-7964 regarding order ID 9351bd91-7288-49e0-86f6-ab9152a119c0, shipped on 2024-07-20 from Petersonmouth to Morenoberg via UPS. The shipment, identified by ID b9b38c83-8650-49b4-ae03-969b4f8f7b6c, contains 2 units of Smart Watches (SKU: SKUsWFymq). The estimated delivery date was 2024-11-27, but the actual delivery occurred on 2024-08-06. The shipping cost was $50.49, and the payment status is 'Refunded'."
+Entities: {
+    "Customer Name": "Eric Powers",
+    "Contact Information": "(463)814-7964",
+    "Order ID": "9351bd91-7288-49e0-86f6-ab9152a119c0",
+    "Shipment Date": "2024-07-20",
+    "From Location": "Petersonmouth",
+    "To Location": "Morenoberg",
+    "Carrier": "UPS",
+    "Shipment ID": "b9b38c83-8650-49b4-ae03-969b4f8f7b6c",
+    "Quantity": 2,
+    "Product Description": "Smart Watches",
+    "SKU": "SKUsWFymq",
+    "Estimated Delivery Date": "2024-11-27",
+    "Actual Delivery Date": "2024-08-06",
+    "Shipping Cost": 50.49,
+    "Payment Status": "Refunded"
+}

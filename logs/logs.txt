@@ -1,0 +1,874 @@
+[2024-12-03 12:36:01,840] root - INFO - Logging setup complete.
+[2024-12-03 12:36:01,857] root - INFO - Logging setup complete.
+[2024-12-03 12:36:01,960] root - INFO - DataGenerator instance created.
+[2024-12-03 12:36:01,960] root - INFO - Generating diverse example.
+[2024-12-03 12:36:25,258] root - INFO - Logging setup complete.
+[2024-12-03 12:36:25,258] root - INFO - Logging setup complete.
+[2024-12-03 12:36:25,363] root - INFO - 5 NER examples generated and saved to 'data&prompt\few_shot_examples.json'.
+[2024-12-03 12:36:25,363] root - INFO - PromptFormatter initialized with examples file path: data&prompt\few_shot_examples.json
+[2024-12-03 12:36:25,377] root - INFO - Loaded 5 examples from data&prompt\few_shot_examples.json.
+[2024-12-03 12:36:25,378] root - INFO - Prompt formatted successfully.
+[2024-12-03 12:36:25,378] root - INFO - Prompt template saved to 'data&prompt\prompt_template.txt'.
+[2024-12-03 12:55:15,844] root - INFO - Logging setup complete.
+[2024-12-03 12:55:15,929] werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2024-12-03 12:55:15,929] werkzeug - INFO - [33mPress CTRL+C to quit[0m
+[2024-12-03 12:55:15,932] werkzeug - INFO -  * Restarting with stat
+[2024-12-03 12:55:16,701] root - INFO - Logging setup complete.
+[2024-12-03 12:55:16,721] werkzeug - WARNING -  * Debugger is active!
+[2024-12-03 12:55:16,732] werkzeug - INFO -  * Debugger PIN: 127-705-783
+[2024-12-03 12:56:50,253] root - INFO - Logging setup complete.
+[2024-12-03 12:56:50,292] werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2024-12-03 12:56:50,293] werkzeug - INFO - [33mPress CTRL+C to quit[0m
+[2024-12-03 12:56:50,293] werkzeug - INFO -  * Restarting with stat
+[2024-12-03 12:56:51,190] root - INFO - Logging setup complete.
+[2024-12-03 12:56:51,216] werkzeug - WARNING -  * Debugger is active!
+[2024-12-03 12:56:51,223] werkzeug - INFO -  * Debugger PIN: 127-705-783
+[2024-12-03 12:58:28,713] root - INFO - Logging setup complete.
+[2024-12-03 12:58:28,742] werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2024-12-03 12:58:28,742] werkzeug - INFO - [33mPress CTRL+C to quit[0m
+[2024-12-03 12:58:28,744] werkzeug - INFO -  * Restarting with stat
+[2024-12-03 12:58:29,458] root - INFO - Logging setup complete.
+[2024-12-03 12:58:29,473] werkzeug - WARNING -  * Debugger is active!
+[2024-12-03 12:58:29,478] werkzeug - INFO -  * Debugger PIN: 127-705-783
+[2024-12-03 13:03:18,091] root - INFO - Logging setup complete.
+[2024-12-03 13:04:38,880] root - INFO - Logging setup complete.
+[2024-12-03 13:04:38,954] root - INFO - Logging setup complete.
+[2024-12-03 13:04:38,961] root - INFO - Extracting entities from input text: Shipment ID SH789123 with Order ID OR56789 was dispatched via DHL from Los Angeles, CA to New York, NY on 2024-12-01. The shipment contains 50 units of Laptops (SKU: LT500), with an estimated delivery date of 2024-12-05. The shipping cost is $100, and the delivery status is currently 'In Transit'.
+[2024-12-03 13:04:38,991] root - ERROR - Failed to extract entities: The api_key client option must be set either by passing api_key to the client or by setting the GROQ_API_KEY environment variable
+[2024-12-03 13:05:58,402] root - INFO - Logging setup complete.
+[2024-12-03 13:05:58,412] root - INFO - Extracting entities from input text: Shipment ID SH789123 with Order ID OR56789 was dispatched via DHL from Los Angeles, CA to New York, NY on 2024-12-01. The shipment contains 50 units of Laptops (SKU: LT500), with an estimated delivery date of 2024-12-05. The shipping cost is $100, and the delivery status is currently 'In Transit'.
+[2024-12-03 13:05:58,416] root - ERROR - Failed to extract entities: The api_key client option must be set either by passing api_key to the client or by setting the GROQ_API_KEY environment variable
+[2024-12-03 13:06:00,263] root - INFO - Logging setup complete.
+[2024-12-03 13:06:00,286] root - INFO - Extracting entities from input text: Shipment ID SH789123 with Order ID OR56789 was dispatched via DHL from Los Angeles, CA to New York, NY on 2024-12-01. The shipment contains 50 units of Laptops (SKU: LT500), with an estimated delivery date of 2024-12-05. The shipping cost is $100, and the delivery status is currently 'In Transit'.
+[2024-12-03 13:06:00,289] root - ERROR - Failed to extract entities: The api_key client option must be set either by passing api_key to the client or by setting the GROQ_API_KEY environment variable
+[2024-12-03 13:06:00,659] root - INFO - Logging setup complete.
+[2024-12-03 13:06:00,680] root - INFO - Extracting entities from input text: Shipment ID SH789123 with Order ID OR56789 was dispatched via DHL from Los Angeles, CA to New York, NY on 2024-12-01. The shipment contains 50 units of Laptops (SKU: LT500), with an estimated delivery date of 2024-12-05. The shipping cost is $100, and the delivery status is currently 'In Transit'.
+[2024-12-03 13:06:00,683] root - ERROR - Failed to extract entities: The api_key client option must be set either by passing api_key to the client or by setting the GROQ_API_KEY environment variable
+[2024-12-03 13:06:00,837] root - INFO - Logging setup complete.
+[2024-12-03 13:06:00,847] root - INFO - Extracting entities from input text: Shipment ID SH789123 with Order ID OR56789 was dispatched via DHL from Los Angeles, CA to New York, NY on 2024-12-01. The shipment contains 50 units of Laptops (SKU: LT500), with an estimated delivery date of 2024-12-05. The shipping cost is $100, and the delivery status is currently 'In Transit'.
+[2024-12-03 13:06:00,849] root - ERROR - Failed to extract entities: The api_key client option must be set either by passing api_key to the client or by setting the GROQ_API_KEY environment variable
+[2024-12-03 13:06:05,759] root - INFO - Logging setup complete.
+[2024-12-03 13:06:05,821] root - INFO - Logging setup complete.
+[2024-12-03 13:06:08,763] root - INFO - Logging setup complete.
+[2024-12-03 13:06:08,819] root - INFO - Logging setup complete.
+[2024-12-03 13:06:08,822] root - INFO - Extracting entities from input text: Shipment ID SH789123 with Order ID OR56789 was dispatched via DHL from Los Angeles, CA to New York, NY on 2024-12-01. The shipment contains 50 units of Laptops (SKU: LT500), with an estimated delivery date of 2024-12-05. The shipping cost is $100, and the delivery status is currently 'In Transit'.
+[2024-12-03 13:06:08,824] root - ERROR - Failed to extract entities: The api_key client option must be set either by passing api_key to the client or by setting the GROQ_API_KEY environment variable
+[2024-12-03 13:06:47,881] root - INFO - Logging setup complete.
+[2024-12-03 13:06:47,888] root - INFO - Extracting entities from input text: Shipment ID SH789123 with Order ID OR56789 was dispatched via DHL from Los Angeles, CA to New York, NY on 2024-12-01. The shipment contains 50 units of Laptops (SKU: LT500), with an estimated delivery date of 2024-12-05. The shipping cost is $100, and the delivery status is currently 'In Transit'.
+[2024-12-03 13:06:47,889] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 13:06:47,890] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 13:09:04,021] root - INFO - Logging setup complete.
+[2024-12-03 13:09:10,093] root - INFO - Logging setup complete.
+[2024-12-03 13:09:10,150] root - INFO - Logging setup complete.
+[2024-12-03 13:09:10,153] root - INFO - Extracting entities from input text: Shipment ID SH789123 with Order ID OR56789 was dispatched via DHL from Los Angeles, CA to New York, NY on 2024-12-01. The shipment contains 50 units of Laptops (SKU: LT500), with an estimated delivery date of 2024-12-05. The shipping cost is $100, and the delivery status is currently 'In Transit'.
+[2024-12-03 13:09:11,803] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 13:09:11,809] root - ERROR - Failed to extract entities: Expecting ',' delimiter: line 13 column 36 (char 376)
+[2024-12-03 13:11:54,582] root - INFO - Logging setup complete.
+[2024-12-03 13:11:54,586] root - INFO - Logging setup complete.
+[2024-12-03 13:11:55,091] root - INFO - Logging setup complete.
+[2024-12-03 13:11:55,134] werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2024-12-03 13:11:55,134] werkzeug - INFO - [33mPress CTRL+C to quit[0m
+[2024-12-03 13:11:55,148] werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+[2024-12-03 13:11:55,663] root - INFO - Logging setup complete.
+[2024-12-03 13:11:55,665] root - INFO - Logging setup complete.
+[2024-12-03 13:11:56,172] root - INFO - Logging setup complete.
+[2024-12-03 13:11:56,190] werkzeug - WARNING -  * Debugger is active!
+[2024-12-03 13:11:56,197] werkzeug - INFO -  * Debugger PIN: 127-705-783
+[2024-12-03 13:12:04,834] werkzeug - INFO -  * Detected change in 'C:\\PW_Skills\\ner_prompt_tuning\\main.py', reloading
+[2024-12-03 13:12:04,834] werkzeug - INFO -  * Detected change in 'C:\\PW_Skills\\ner_prompt_tuning\\main.py', reloading
+[2024-12-03 13:12:04,835] werkzeug - INFO -  * Detected change in 'C:\\PW_Skills\\ner_prompt_tuning\\main.py', reloading
+[2024-12-03 13:12:05,376] werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+[2024-12-03 13:12:05,726] root - INFO - Logging setup complete.
+[2024-12-03 13:12:05,728] root - INFO - Logging setup complete.
+[2024-12-03 13:12:05,830] root - INFO - Generating diverse example for sentence type: short
+[2024-12-03 13:12:05,832] root - INFO - Generating diverse example for sentence type: intermediate
+[2024-12-03 13:12:05,832] root - INFO - Generating diverse example for sentence type: long
+[2024-12-03 13:12:05,832] root - INFO - Generating diverse example for sentence type: very_long
+[2024-12-03 13:12:05,834] root - INFO - Generating diverse example for sentence type: detailed
+[2024-12-03 13:12:05,836] root - INFO - 5 NER examples generated and saved to 'data&prompt\few_shot_examples.json'.
+[2024-12-03 13:12:05,836] root - INFO - PromptFormatter initialized with examples file path: data&prompt\few_shot_examples.json
+[2024-12-03 13:12:05,846] root - INFO - Loaded 5 examples from data&prompt\few_shot_examples.json.
+[2024-12-03 13:12:05,847] root - INFO - Prompt formatted successfully.
+[2024-12-03 13:12:05,847] root - INFO - Prompt template saved to 'data&prompt\prompt_template.txt'.
+[2024-12-03 13:12:24,803] root - INFO - Logging setup complete.
+[2024-12-03 13:12:30,116] root - INFO - Logging setup complete.
+[2024-12-03 13:12:30,194] root - INFO - Logging setup complete.
+[2024-12-03 13:12:30,196] root - INFO - Extracting entities from input text: Shipment ID SH789123 with Order ID OR56789 was dispatched via DHL from Los Angeles, CA to New York, NY on 2024-12-01. The shipment contains 50 units of Laptops (SKU: LT500), with an estimated delivery date of 2024-12-05. The shipping cost is $100, and the delivery status is currently 'In Transit'.
+[2024-12-03 13:12:31,069] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 13:13:05,572] root - INFO - Logging setup complete.
+[2024-12-03 13:13:07,922] root - INFO - Logging setup complete.
+[2024-12-03 13:26:02,854] root - INFO - Logging setup complete.
+[2024-12-03 13:26:02,932] root - INFO - Logging setup complete.
+[2024-12-03 13:26:02,941] root - INFO - Extracting entities from input text: Shipment ID SH12345 with Order ID OR78965 was sent via FedEx from San Diego, CA to Denver, CO on 2024-11-30. It contains 30 units of Wireless Headphones (SKU: WH500) at a shipping cost of $25, with the estimated delivery date being 2024-12-04. Payment status is marked as Paid, and the delivery status is Out for Delivery.
+[2024-12-03 13:26:04,160] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 13:26:58,763] root - INFO - Logging setup complete.
+[2024-12-03 13:27:05,294] root - INFO - Logging setup complete.
+[2024-12-03 13:27:05,301] root - INFO - Extracting entities from input text: Shipment ID SH89012 tied to Order ID OR98765 was shipped via USPS from Seattle, WA to Chicago, IL on 2024-11-28. The shipment consists of 200 units of Gaming Consoles (SKU: GC789), with an estimated delivery date of 2024-12-02. The shipping cost of $75.00 has been marked Paid, and the delivery status is 'Pending.' The order was placed on 2024-11-25 by Michael Johnson, whose contact email is michael.j@example.com and phone number is 555-987-6543. Additional notes mention that the shipment requires signature upon delivery to ensure product security.
+[2024-12-03 13:27:06,399] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 13:27:31,061] root - INFO - Logging setup complete.
+[2024-12-03 13:27:31,147] root - INFO - Logging setup complete.
+[2024-12-03 13:27:31,150] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 13:27:49,046] root - INFO - Logging setup complete.
+[2024-12-03 13:27:49,049] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 13:27:50,261] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 13:27:51,024] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 13:27:51,030] root - ERROR - Failed to extract entities: Expecting ',' delimiter: line 19 column 95 (char 666)
+[2024-12-03 14:20:34,352] root - INFO - Logging setup complete.
+[2024-12-03 14:20:40,351] root - INFO - Logging setup complete.
+[2024-12-03 14:20:40,420] root - INFO - Logging setup complete.
+[2024-12-03 14:20:55,081] root - INFO - Logging setup complete.
+[2024-12-03 14:21:00,327] root - INFO - Logging setup complete.
+[2024-12-03 14:21:02,955] root - INFO - Logging setup complete.
+[2024-12-03 14:22:16,458] root - INFO - Logging setup complete.
+[2024-12-03 14:22:34,668] root - INFO - Logging setup complete.
+[2024-12-03 14:22:34,758] root - INFO - Logging setup complete.
+[2024-12-03 14:22:40,397] root - INFO - Logging setup complete.
+[2024-12-03 14:22:51,578] root - INFO - Logging setup complete.
+[2024-12-03 14:22:51,653] root - INFO - Logging setup complete.
+[2024-12-03 14:24:11,052] root - INFO - Logging setup complete.
+[2024-12-03 14:24:19,234] root - INFO - Logging setup complete.
+[2024-12-03 14:24:19,309] root - INFO - Logging setup complete.
+[2024-12-03 14:24:24,024] root - INFO - Logging setup complete.
+[2024-12-03 14:27:06,731] root - INFO - Logging setup complete.
+[2024-12-03 14:27:10,185] root - INFO - Logging setup complete.
+[2024-12-03 14:27:27,326] root - INFO - Logging setup complete.
+[2024-12-03 14:27:30,090] root - INFO - Logging setup complete.
+[2024-12-03 14:27:30,159] root - INFO - Logging setup complete.
+[2024-12-03 14:27:30,176] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 14:27:47,443] root - INFO - Logging setup complete.
+[2024-12-03 14:27:47,458] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 14:27:49,837] root - INFO - Logging setup complete.
+[2024-12-03 14:27:49,868] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 14:27:50,286] root - INFO - Logging setup complete.
+[2024-12-03 14:27:50,340] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 14:27:50,537] root - INFO - Logging setup complete.
+[2024-12-03 14:27:50,575] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 14:27:50,771] root - INFO - Logging setup complete.
+[2024-12-03 14:27:51,002] root - INFO - Logging setup complete.
+[2024-12-03 14:27:51,070] root - INFO - Logging setup complete.
+[2024-12-03 14:27:51,285] root - INFO - Logging setup complete.
+[2024-12-03 14:27:51,350] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 14:27:51,657] root - INFO - Logging setup complete.
+[2024-12-03 14:27:51,700] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 14:27:51,822] root - INFO - Logging setup complete.
+[2024-12-03 14:27:51,867] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 14:27:54,217] root - INFO - Logging setup complete.
+[2024-12-03 14:27:54,281] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 14:27:59,666] root - INFO - Logging setup complete.
+[2024-12-03 14:27:59,772] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 14:28:01,899] root - INFO - Logging setup complete.
+[2024-12-03 14:28:13,294] root - INFO - Logging setup complete.
+[2024-12-03 14:28:13,437] root - INFO - Logging setup complete.
+[2024-12-03 14:28:13,481] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 14:31:29,154] root - INFO - Logging setup complete.
+[2024-12-03 14:31:32,341] root - INFO - Logging setup complete.
+[2024-12-03 14:31:32,402] root - INFO - Logging setup complete.
+[2024-12-03 14:31:39,758] root - INFO - Logging setup complete.
+[2024-12-03 14:35:38,974] root - INFO - Logging setup complete.
+[2024-12-03 14:35:41,363] root - INFO - Logging setup complete.
+[2024-12-03 14:35:41,417] root - INFO - Logging setup complete.
+[2024-12-03 14:36:33,096] root - INFO - Logging setup complete.
+[2024-12-03 14:36:39,670] root - INFO - Logging setup complete.
+[2024-12-03 14:36:39,759] root - INFO - Logging setup complete.
+[2024-12-03 14:36:41,976] root - INFO - Logging setup complete.
+[2024-12-03 14:36:56,913] root - INFO - Logging setup complete.
+[2024-12-03 14:37:00,675] root - INFO - Logging setup complete.
+[2024-12-03 14:37:00,756] root - INFO - Logging setup complete.
+[2024-12-03 14:41:46,824] root - INFO - Logging setup complete.
+[2024-12-03 14:41:50,389] root - INFO - Logging setup complete.
+[2024-12-03 14:41:50,463] root - INFO - Logging setup complete.
+[2024-12-03 15:17:05,839] root - INFO - Logging setup complete.
+[2024-12-03 15:17:14,306] root - INFO - Logging setup complete.
+[2024-12-03 15:17:14,400] root - INFO - Logging setup complete.
+[2024-12-03 15:17:14,407] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:17:14,407] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 15:17:14,407] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:17:34,319] root - INFO - Logging setup complete.
+[2024-12-03 15:17:38,030] root - INFO - Logging setup complete.
+[2024-12-03 15:17:38,103] root - INFO - Logging setup complete.
+[2024-12-03 15:17:38,103] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:17:38,116] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 15:17:38,117] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:18:18,744] root - INFO - Logging setup complete.
+[2024-12-03 15:18:48,474] root - INFO - Logging setup complete.
+[2024-12-03 15:18:48,554] root - INFO - Logging setup complete.
+[2024-12-03 15:18:51,744] root - INFO - Logging setup complete.
+[2024-12-03 15:18:57,342] root - INFO - Logging setup complete.
+[2024-12-03 15:18:57,449] root - INFO - Logging setup complete.
+[2024-12-03 15:18:57,459] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:19:00,207] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:19:00,224] root - ERROR - Failed to extract entities: Expecting ',' delimiter: line 17 column 31 (char 583)
+[2024-12-03 15:19:33,632] root - INFO - Logging setup complete.
+[2024-12-03 15:19:33,632] root - INFO - Logging setup complete.
+[2024-12-03 15:19:33,769] root - INFO - Generating diverse example for sentence type: short
+[2024-12-03 15:19:33,769] root - INFO - Generating diverse example for sentence type: intermediate
+[2024-12-03 15:19:33,769] root - INFO - Generating diverse example for sentence type: long
+[2024-12-03 15:19:33,769] root - INFO - Generating diverse example for sentence type: very_long
+[2024-12-03 15:19:33,769] root - INFO - 4 NER examples generated and saved to 'data&prompt\few_shot_examples.json'.
+[2024-12-03 15:19:33,769] root - INFO - PromptFormatter initialized with examples file path: data&prompt\few_shot_examples.json
+[2024-12-03 15:19:33,782] root - INFO - Loaded 4 examples from data&prompt\few_shot_examples.json.
+[2024-12-03 15:19:33,782] root - INFO - Prompt formatted successfully.
+[2024-12-03 15:19:33,782] root - INFO - Prompt template saved to 'data&prompt\prompt_template.txt'.
+[2024-12-03 15:19:40,557] root - INFO - Logging setup complete.
+[2024-12-03 15:19:47,985] root - INFO - Logging setup complete.
+[2024-12-03 15:19:48,023] root - INFO - Logging setup complete.
+[2024-12-03 15:19:48,810] root - INFO - Logging setup complete.
+[2024-12-03 15:19:55,167] root - INFO - Logging setup complete.
+[2024-12-03 15:19:55,243] root - INFO - Logging setup complete.
+[2024-12-03 15:19:55,254] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:19:57,346] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:21:12,143] root - INFO - Logging setup complete.
+[2024-12-03 15:21:14,273] root - INFO - Logging setup complete.
+[2024-12-03 15:21:37,495] root - INFO - Logging setup complete.
+[2024-12-03 15:21:46,066] root - INFO - Logging setup complete.
+[2024-12-03 15:21:50,763] root - INFO - Logging setup complete.
+[2024-12-03 15:21:50,815] root - INFO - Logging setup complete.
+[2024-12-03 15:21:50,832] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:21:50,833] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 15:21:50,833] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:22:24,369] root - INFO - Logging setup complete.
+[2024-12-03 15:22:27,458] root - INFO - Logging setup complete.
+[2024-12-03 15:22:27,466] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:22:27,470] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 15:22:27,470] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:22:30,549] root - INFO - Logging setup complete.
+[2024-12-03 15:22:42,190] root - INFO - Logging setup complete.
+[2024-12-03 15:22:42,269] root - INFO - Logging setup complete.
+[2024-12-03 15:22:42,996] root - INFO - Logging setup complete.
+[2024-12-03 15:22:48,272] root - INFO - Logging setup complete.
+[2024-12-03 15:22:48,363] root - INFO - Logging setup complete.
+[2024-12-03 15:22:48,373] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:22:48,373] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 15:22:48,373] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:23:54,959] root - INFO - Logging setup complete.
+[2024-12-03 15:23:54,963] root - INFO - Logging setup complete.
+[2024-12-03 15:23:55,085] root - INFO - Generating diverse example for sentence type: short
+[2024-12-03 15:23:55,085] root - INFO - Generating diverse example for sentence type: intermediate
+[2024-12-03 15:23:55,085] root - INFO - Generating diverse example for sentence type: long
+[2024-12-03 15:23:55,085] root - INFO - Generating diverse example for sentence type: very_long
+[2024-12-03 15:23:55,092] root - INFO - 4 NER examples generated and saved to 'data&prompt\few_shot_examples.json'.
+[2024-12-03 15:23:55,092] root - INFO - PromptFormatter initialized with examples file path: data&prompt\few_shot_examples.json
+[2024-12-03 15:23:55,111] root - INFO - Loaded 4 examples from data&prompt\few_shot_examples.json.
+[2024-12-03 15:23:55,116] root - INFO - Prompt formatted successfully.
+[2024-12-03 15:23:55,116] root - INFO - Prompt template saved to 'data&prompt\prompt_template.txt'.
+[2024-12-03 15:24:00,175] root - INFO - Logging setup complete.
+[2024-12-03 15:24:09,513] root - INFO - Logging setup complete.
+[2024-12-03 15:24:13,968] root - INFO - Logging setup complete.
+[2024-12-03 15:24:14,052] root - INFO - Logging setup complete.
+[2024-12-03 15:24:14,080] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:24:15,591] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:24:15,596] root - INFO - Entities response: {
+    "Shipment ID": "SH76543",
+    "Order ID": "OR99876",
+    "Carrier": "BlueDart",
+    "From Location": "Dallas, TX",
+    "To Location": "Phoenix, AZ",
+    "Shipment Date": "2024-11-26",
+    "Product Description": "Fitness Trackers",
+    "Quantity": 500,
+    "Product ID/SKU": "FT456",
+    "Shipping Cost": 200.00,
+    "Estimated Delivery Date": "2024-12-01",
+    "Customer Name": "Sarah Lee",
+    "Contact Information": {
+        "Email": "sarah.lee@example.com",
+        "Phone": "555-123-6789"
+    },
+    "Address": "123 Main St, Phoenix, AZ 85001",
+    "Payment Status": "Completed",
+    "Delivery Status": "Shipped",
+    "Service Status": "Active"
+[2024-12-03 15:24:15,600] root - ERROR - Failed to extract entities: Expecting ',' delimiter: line 21 column 31 (char 655)
+[2024-12-03 15:24:21,103] root - INFO - Logging setup complete.
+[2024-12-03 15:24:21,121] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:24:23,030] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:24:23,032] root - INFO - Entities response: {
+    "Shipment ID": "SH76543",
+    "Order ID": "OR99876",
+    "Carrier": "BlueDart",
+    "From Location": "Dallas, TX",
+    "To Location": "Phoenix, AZ",
+    "Shipment Date": "2024-11-26",
+    "Product Description": "Fitness Trackers",
+    "Quantity": 500,
+    "Product ID/SKU": "FT456",
+    "Shipping Cost": 200.0,
+    "Payment Status": "Completed",
+    "Customer Name": "Sarah Lee",
+    "Contact Information": "sarah.lee@example.com; 555-123-6789",
+    "Address": "123 Main St, Phoenix, AZ 85001",
+    "Service Status": "Active",
+    "Estimated Delivery Date": "2024-12-01"
+}
+[2024-12-03 15:24:37,825] root - INFO - Logging setup complete.
+[2024-12-03 15:24:37,849] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:24:39,760] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:24:39,760] root - INFO - Entities response: {
+    "Shipment ID": "SH76543",
+    "Order ID": "OR99876",
+    "Carrier": "BlueDart",
+    "From Location": "Dallas, TX",
+    "To Location": "Phoenix, AZ",
+    "Shipment Date": "2024-11-26",
+    "Product Description": "Fitness Trackers",
+    "Quantity": 500,
+    "Product ID/SKU": "FT456",
+    "Total Cost": 25000.0,
+    "Shipping Cost": 200.0,
+    "Payment Status": "Completed",
+    "Customer Name": "Sarah Lee",
+    "Contact Information": {
+        "Email": "sarah.lee@example.com",
+        "Phone Number": "555-123-6789"
+    },
+    "Contact Address": "123 Main St, Phoenix, AZ 85001",
+    "Estimated Delivery Date": "2024-12-01",
+    "Delivery Status": "Shipped",
+    "Service Status": "Active"
+}
+[2024-12-03 15:26:20,994] root - INFO - Logging setup complete.
+[2024-12-03 15:26:21,014] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:26:21,018] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 15:26:21,018] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:26:35,670] root - INFO - Logging setup complete.
+[2024-12-03 15:26:35,673] root - INFO - Logging setup complete.
+[2024-12-03 15:26:35,785] root - INFO - Generating diverse example for sentence type: short
+[2024-12-03 15:26:35,791] root - INFO - Generating diverse example for sentence type: intermediate
+[2024-12-03 15:26:35,792] root - INFO - Generating diverse example for sentence type: long
+[2024-12-03 15:26:35,792] root - INFO - Generating diverse example for sentence type: very_long
+[2024-12-03 15:26:35,794] root - INFO - 4 NER examples generated and saved to 'data&prompt\few_shot_examples.json'.
+[2024-12-03 15:26:35,794] root - INFO - PromptFormatter initialized with examples file path: data&prompt\few_shot_examples.json
+[2024-12-03 15:26:35,816] root - INFO - Loaded 4 examples from data&prompt\few_shot_examples.json.
+[2024-12-03 15:26:35,816] root - INFO - Prompt formatted successfully.
+[2024-12-03 15:26:35,820] root - INFO - Prompt template saved to 'data&prompt\prompt_template.txt'.
+[2024-12-03 15:26:41,115] root - INFO - Logging setup complete.
+[2024-12-03 15:26:53,139] root - INFO - Logging setup complete.
+[2024-12-03 15:26:58,569] root - INFO - Logging setup complete.
+[2024-12-03 15:26:58,628] root - INFO - Logging setup complete.
+[2024-12-03 15:26:58,649] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:27:00,149] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:27:00,959] root - INFO - Logging setup complete.
+[2024-12-03 15:27:00,986] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:27:01,914] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:27:42,657] root - INFO - Logging setup complete.
+[2024-12-03 15:27:42,754] root - INFO - Logging setup complete.
+[2024-12-03 15:27:48,231] root - INFO - Logging setup complete.
+[2024-12-03 15:27:56,442] root - INFO - Logging setup complete.
+[2024-12-03 15:27:56,514] root - INFO - Logging setup complete.
+[2024-12-03 15:27:56,527] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:27:57,910] root - INFO - Logging setup complete.
+[2024-12-03 15:27:57,930] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:27:57,934] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:27:59,339] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:28:09,500] root - INFO - Logging setup complete.
+[2024-12-03 15:28:11,384] root - INFO - Logging setup complete.
+[2024-12-03 15:28:21,836] root - INFO - Logging setup complete.
+[2024-12-03 15:28:25,370] root - INFO - Logging setup complete.
+[2024-12-03 15:28:30,257] root - INFO - Logging setup complete.
+[2024-12-03 15:28:30,347] root - INFO - Logging setup complete.
+[2024-12-03 15:28:30,369] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:28:30,370] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 15:28:30,371] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:28:32,431] root - INFO - Logging setup complete.
+[2024-12-03 15:28:32,450] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:28:32,452] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 15:28:32,452] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:28:33,806] root - INFO - Logging setup complete.
+[2024-12-03 15:28:33,825] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:28:33,825] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 15:28:33,825] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:28:34,242] root - INFO - Logging setup complete.
+[2024-12-03 15:28:34,259] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:28:34,262] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 15:28:34,262] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:28:34,411] root - INFO - Logging setup complete.
+[2024-12-03 15:28:34,434] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:28:34,436] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 15:28:34,436] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:28:34,793] root - INFO - Logging setup complete.
+[2024-12-03 15:28:34,835] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:28:34,835] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 15:28:34,835] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:28:34,975] root - INFO - Logging setup complete.
+[2024-12-03 15:28:35,001] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:28:35,003] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 15:28:35,003] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:31:20,709] root - INFO - Logging setup complete.
+[2024-12-03 15:31:28,839] root - INFO - Logging setup complete.
+[2024-12-03 15:31:32,405] root - INFO - Logging setup complete.
+[2024-12-03 15:31:32,473] root - INFO - Logging setup complete.
+[2024-12-03 15:31:32,477] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:31:32,482] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 15:31:32,482] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:31:34,477] root - INFO - Logging setup complete.
+[2024-12-03 15:31:34,478] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:31:34,478] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 15:31:34,478] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:31:44,702] root - INFO - Logging setup complete.
+[2024-12-03 15:31:49,772] root - INFO - Logging setup complete.
+[2024-12-03 15:31:53,732] root - INFO - Logging setup complete.
+[2024-12-03 15:31:53,798] root - INFO - Logging setup complete.
+[2024-12-03 15:31:53,802] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:31:53,802] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 15:31:53,802] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:31:55,014] root - INFO - Logging setup complete.
+[2024-12-03 15:31:55,023] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:31:55,024] root - ERROR - API key must be set in the environment variable 'GROQ_API_KEY'.
+[2024-12-03 15:31:55,024] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:33:08,161] root - INFO - Logging setup complete.
+[2024-12-03 15:33:14,944] root - INFO - Logging setup complete.
+[2024-12-03 15:33:18,639] root - INFO - Logging setup complete.
+[2024-12-03 15:33:18,681] root - INFO - Logging setup complete.
+[2024-12-03 15:33:18,681] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:33:20,765] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:33:21,476] root - INFO - Logging setup complete.
+[2024-12-03 15:33:21,488] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:33:23,530] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:33:23,535] root - ERROR - Failed to extract entities: Expecting ',' delimiter: line 21 column 31 (char 651)
+[2024-12-03 15:33:30,687] root - INFO - Logging setup complete.
+[2024-12-03 15:33:30,694] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:33:32,643] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:33:52,641] root - INFO - Logging setup complete.
+[2024-12-03 15:33:52,745] root - INFO - Logging setup complete.
+[2024-12-03 15:33:52,748] root - INFO - Extracting entities from input text: Shipment ID SH89012 tied to Order ID OR98765 was shipped via USPS from Seattle, WA to Chicago, IL on 2024-11-28. The shipment consists of 200 units of Gaming Consoles (SKU: GC789), with an estimated delivery date of 2024-12-02. The shipping cost of $75.00 has been marked Paid, and the delivery status is 'Pending.' The order was placed on 2024-11-25 by Michael Johnson, whose contact email is michael.j@example.com and phone number is 555-987-6543. Additional notes mention that the shipment requires signature upon delivery to ensure product security.
+[2024-12-03 15:33:53,772] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:34:03,327] root - INFO - Logging setup complete.
+[2024-12-03 15:34:08,086] root - INFO - Logging setup complete.
+[2024-12-03 15:34:14,040] root - INFO - Logging setup complete.
+[2024-12-03 15:34:14,089] root - INFO - Logging setup complete.
+[2024-12-03 15:34:14,089] root - INFO - Extracting entities from input text: Shipment ID SH89012 tied to Order ID OR98765 was shipped via USPS from Seattle, WA to Chicago, IL on 2024-11-28. The shipment consists of 200 units of Gaming Consoles (SKU: GC789), with an estimated delivery date of 2024-12-02. The shipping cost of $75.00 has been marked Paid, and the delivery status is 'Pending.' The order was placed on 2024-11-25 by Michael Johnson, whose contact email is michael.j@example.com and phone number is 555-987-6543. Additional notes mention that the shipment requires signature upon delivery to ensure product security.
+[2024-12-03 15:34:15,447] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:34:15,454] root - ERROR - Failed to extract entities: Expecting ',' delimiter: line 15 column 66 (char 485)
+[2024-12-03 15:34:18,446] root - INFO - Logging setup complete.
+[2024-12-03 15:34:18,453] root - INFO - Extracting entities from input text: Shipment ID SH89012 tied to Order ID OR98765 was shipped via USPS from Seattle, WA to Chicago, IL on 2024-11-28. The shipment consists of 200 units of Gaming Consoles (SKU: GC789), with an estimated delivery date of 2024-12-02. The shipping cost of $75.00 has been marked Paid, and the delivery status is 'Pending.' The order was placed on 2024-11-25 by Michael Johnson, whose contact email is michael.j@example.com and phone number is 555-987-6543. Additional notes mention that the shipment requires signature upon delivery to ensure product security.
+[2024-12-03 15:34:19,640] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:34:34,617] root - INFO - Logging setup complete.
+[2024-12-03 15:34:46,955] root - INFO - Logging setup complete.
+[2024-12-03 15:34:52,309] root - INFO - Logging setup complete.
+[2024-12-03 15:34:52,366] root - INFO - Logging setup complete.
+[2024-12-03 15:34:52,372] root - INFO - Extracting entities from input text: Shipment ID SH89012 tied to Order ID OR98765 was shipped via USPS from Seattle, WA to Chicago, IL on 2024-11-28. The shipment consists of 200 units of Gaming Consoles (SKU: GC789), with an estimated delivery date of 2024-12-02. The shipping cost of $75.00 has been marked Paid, and the delivery status is 'Pending.' The order was placed on 2024-11-25 by Michael Johnson, whose contact email is michael.j@example.com and phone number is 555-987-6543. Additional notes mention that the shipment requires signature upon delivery to ensure product security.
+[2024-12-03 15:34:53,535] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:35:10,919] root - INFO - Logging setup complete.
+[2024-12-03 15:35:10,985] root - INFO - Logging setup complete.
+[2024-12-03 15:35:10,995] root - INFO - Extracting entities from input text: "Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage."
+[2024-12-03 15:35:11,939] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:35:16,725] root - INFO - Logging setup complete.
+[2024-12-03 15:35:16,732] root - INFO - Extracting entities from input text: "Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage."
+[2024-12-03 15:35:17,705] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:35:17,708] root - ERROR - Failed to extract entities: Expecting ',' delimiter: line 17 column 44 (char 511)
+[2024-12-03 15:35:19,846] root - INFO - Logging setup complete.
+[2024-12-03 15:35:19,853] root - INFO - Extracting entities from input text: "Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage."
+[2024-12-03 15:35:21,392] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:35:21,395] root - ERROR - Failed to extract entities: Expecting ',' delimiter: line 21 column 77 (char 730)
+[2024-12-03 15:35:31,958] root - INFO - Logging setup complete.
+[2024-12-03 15:35:32,029] root - INFO - Logging setup complete.
+[2024-12-03 15:35:32,032] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:35:33,149] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:35:33,149] root - ERROR - Failed to extract entities: Expecting ',' delimiter: line 19 column 31 (char 644)
+[2024-12-03 15:35:34,728] root - INFO - Logging setup complete.
+[2024-12-03 15:35:34,729] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:35:36,139] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:35:49,153] root - INFO - Logging setup complete.
+[2024-12-03 15:35:49,252] root - INFO - Logging setup complete.
+[2024-12-03 15:35:49,252] root - INFO - Extracting entities from input text: "Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage."
+[2024-12-03 15:35:50,661] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:35:55,141] root - INFO - Logging setup complete.
+[2024-12-03 15:35:55,141] root - INFO - Extracting entities from input text: "Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage."
+[2024-12-03 15:35:56,308] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:35:56,310] root - ERROR - Failed to extract entities: Expecting ',' delimiter: line 23 column 108 (char 773)
+[2024-12-03 15:37:58,423] root - INFO - Logging setup complete.
+[2024-12-03 15:37:58,426] root - INFO - Extracting entities from input text: "Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage."
+[2024-12-03 15:37:58,431] root - ERROR - API key must be provided.
+[2024-12-03 15:37:58,431] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:38:00,000] root - INFO - Logging setup complete.
+[2024-12-03 15:38:00,009] root - INFO - Extracting entities from input text: "Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage."
+[2024-12-03 15:38:00,012] root - ERROR - API key must be provided.
+[2024-12-03 15:38:00,012] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:38:00,974] root - INFO - Logging setup complete.
+[2024-12-03 15:38:00,977] root - INFO - Extracting entities from input text: "Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage."
+[2024-12-03 15:38:00,977] root - ERROR - API key must be provided.
+[2024-12-03 15:38:00,977] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:38:15,582] root - INFO - Logging setup complete.
+[2024-12-03 15:38:28,734] root - INFO - Logging setup complete.
+[2024-12-03 15:38:33,453] root - INFO - Logging setup complete.
+[2024-12-03 15:38:33,539] root - INFO - Logging setup complete.
+[2024-12-03 15:38:33,544] root - INFO - Extracting entities from input text: "Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage."
+[2024-12-03 15:38:33,546] root - ERROR - API key must be provided.
+[2024-12-03 15:38:33,548] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:38:34,453] root - INFO - Logging setup complete.
+[2024-12-03 15:38:34,460] root - INFO - Extracting entities from input text: "Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage."
+[2024-12-03 15:38:34,460] root - ERROR - API key must be provided.
+[2024-12-03 15:38:34,460] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:38:36,070] root - INFO - Logging setup complete.
+[2024-12-03 15:38:36,073] root - INFO - Extracting entities from input text: "Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage."
+[2024-12-03 15:38:36,073] root - ERROR - API key must be provided.
+[2024-12-03 15:38:36,073] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:38:36,238] root - INFO - Logging setup complete.
+[2024-12-03 15:38:36,240] root - INFO - Extracting entities from input text: "Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage."
+[2024-12-03 15:38:36,240] root - ERROR - API key must be provided.
+[2024-12-03 15:38:36,240] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:38:36,414] root - INFO - Logging setup complete.
+[2024-12-03 15:38:36,421] root - INFO - Extracting entities from input text: "Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage."
+[2024-12-03 15:38:36,421] root - ERROR - API key must be provided.
+[2024-12-03 15:38:36,425] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:38:36,581] root - INFO - Logging setup complete.
+[2024-12-03 15:38:36,586] root - INFO - Extracting entities from input text: "Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage."
+[2024-12-03 15:38:36,586] root - ERROR - API key must be provided.
+[2024-12-03 15:38:36,586] root - ERROR - Failed to extract entities: API key is not set.
+[2024-12-03 15:40:03,814] root - INFO - Logging setup complete.
+[2024-12-03 15:40:03,819] root - INFO - Extracting entities from input text: "Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage."
+[2024-12-03 15:40:05,369] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:40:05,377] root - ERROR - Failed to extract entities: Expecting ',' delimiter: line 17 column 31 (char 596)
+[2024-12-03 15:40:08,397] root - INFO - Logging setup complete.
+[2024-12-03 15:40:08,406] root - INFO - Extracting entities from input text: "Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage."
+[2024-12-03 15:40:10,564] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:40:10,564] root - ERROR - Failed to extract entities: Expecting ',' delimiter: line 23 column 108 (char 791)
+[2024-12-03 15:40:16,129] root - INFO - Logging setup complete.
+[2024-12-03 15:40:16,187] root - INFO - Logging setup complete.
+[2024-12-03 15:40:16,193] root - INFO - Extracting entities from input text: Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage.
+[2024-12-03 15:40:17,149] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:42:08,936] root - INFO - Logging setup complete.
+[2024-12-03 15:42:08,936] root - INFO - Logging setup complete.
+[2024-12-03 15:42:08,982] root - INFO - Extracting entities from input text: "Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage."
+[2024-12-03 15:42:09,876] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:42:12,270] root - INFO - Logging setup complete.
+[2024-12-03 15:42:12,274] root - INFO - Extracting entities from input text: "Shipment ID SH76543 linked with Order ID OR99876 was dispatched by BlueDart from Dallas, TX to Phoenix, AZ on 2024-11-26. This shipment contains 500 units of Fitness Trackers (SKU: FT456) at $50 per unit, totaling $25,000.00, with an estimated delivery date of 2024-12-01. The shipping cost of $200.00 was covered by the buyer, and payment was processed through PayPal with status marked as Completed. The recipient, Sarah Lee, resides at 123 Main St, Phoenix, AZ 85001. Her contact email is sarah.lee@example.com, and her phone number is 555-123-6789. The delivery status is 'Shipped,' and the service status is marked as Active. The shipment includes special handling instructions to keep the package in a climate-controlled environment to avoid damage."
+[2024-12-03 15:42:13,235] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:42:26,364] root - INFO - Logging setup complete.
+[2024-12-03 15:42:26,464] root - INFO - Logging setup complete.
+[2024-12-03 15:42:26,464] root - INFO - Extracting entities from input text: "Shipment ID SH89012 tied to Order ID OR98765 was shipped via USPS from Seattle, WA to Chicago, IL on 2024-11-28. The shipment consists of 200 units of Gaming Consoles (SKU: GC789), with an estimated delivery date of 2024-12-02. The shipping cost of $75.00 has been marked Paid, and the delivery status is 'Pending.' The order was placed on 2024-11-25 by Michael Johnson, whose contact email is michael.j@example.com and phone number is 555-987-6543. Additional notes mention that the shipment requires signature upon delivery to ensure product security."
+[2024-12-03 15:42:27,815] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:42:33,490] root - INFO - Logging setup complete.
+[2024-12-03 15:42:33,587] root - INFO - Logging setup complete.
+[2024-12-03 15:42:33,590] root - INFO - Extracting entities from input text: Shipment ID SH89012 tied to Order ID OR98765 was shipped via USPS from Seattle, WA to Chicago, IL on 2024-11-28. The shipment consists of 200 units of Gaming Consoles (SKU: GC789), with an estimated delivery date of 2024-12-02. The shipping cost of $75.00 has been marked Paid, and the delivery status is 'Pending.' The order was placed on 2024-11-25 by Michael Johnson, whose contact email is michael.j@example.com and phone number is 555-987-6543. Additional notes mention that the shipment requires signature upon delivery to ensure product security.
+[2024-12-03 15:42:34,605] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:42:34,605] root - ERROR - JSON decoding error: Expecting ',' delimiter: line 15 column 61 (char 442) - Response content: {
+"Shipment ID": "SH89012",
+"Order ID": "OR98765",
+"Carrier": "USPS",
+"From Location": "Seattle, WA",
+"To Location": "Chicago, IL",
+"Shipment Date": "2024-11-28",
+"Product Description": "Gaming Consoles",
+"Quantity": "200",
+"Product ID/SKU": "GC789",
+"Estimated Delivery Date": "2024-12-02",
+"Shipping Cost": 75.00,
+"Delivery Status": "Pending",
+"Customer Name": "Michael Johnson",
+"Contact Information": "michael.j@example.com, 555-987-6543"
+[2024-12-03 15:44:00,519] root - INFO - Logging setup complete.
+[2024-12-03 15:44:00,526] root - INFO - Extracting entities from input text: Shipment ID SH89012 tied to Order ID OR98765 was shipped via USPS from Seattle, WA to Chicago, IL on 2024-11-28. The shipment consists of 200 units of Gaming Consoles (SKU: GC789), with an estimated delivery date of 2024-12-02. The shipping cost of $75.00 has been marked Paid, and the delivery status is 'Pending.' The order was placed on 2024-11-25 by Michael Johnson, whose contact email is michael.j@example.com and phone number is 555-987-6543. Additional notes mention that the shipment requires signature upon delivery to ensure product security.
+[2024-12-03 15:44:01,877] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:44:01,886] root - INFO - Raw response from model: {
+  "Order ID": "OR98765",
+  "Shipment ID": "SH89012",
+  "Carrier": "USPS",
+  "From Location": "Seattle, WA",
+  "To Location": "Chicago, IL",
+  "Shipment Date": "2024-11-28",
+  "Product Description": "Gaming Consoles",
+  "Quantity": 200,
+  "SKU": "GC789",
+  "Estimated Delivery Date": "2024-12-02",
+  "Shipping Cost": 75.00,
+  "Delivery Status": "Pending",
+  "Payment Status": "Paid",
+  "Customer Name": "Michael Johnson",
+  "Contact Information": "michael.j@example.com, 555-987-6543",
+  "Additional Notes": "requires signature upon delivery to ensure product security"
+}
+[2024-12-03 15:44:07,814] root - INFO - Logging setup complete.
+[2024-12-03 15:44:07,905] root - INFO - Logging setup complete.
+[2024-12-03 15:44:07,914] root - INFO - Extracting entities from input text: "Shipment ID SH89012 tied to Order ID OR98765 was shipped via USPS from Seattle, WA to Chicago, IL on 2024-11-28. The shipment consists of 200 units of Gaming Consoles (SKU: GC789), with an estimated delivery date of 2024-12-02. The shipping cost of $75.00 has been marked Paid, and the delivery status is 'Pending.' The order was placed on 2024-11-25 by Michael Johnson, whose contact email is michael.j@example.com and phone number is 555-987-6543. Additional notes mention that the shipment requires signature upon delivery to ensure product security.:
+[2024-12-03 15:44:08,742] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:44:08,742] root - INFO - Raw response from model: {
+    "Shipment ID": "SH89012",
+    "Order ID": "OR98765",
+    "Carrier": "USPS",
+    "From Location": "Seattle, WA",
+    "To Location": "Chicago, IL",
+    "Shipment Date": "2024-11-28",
+    "Product Description": "Gaming Consoles",
+    "Quantity": "200",
+    "SKU": "GC789",
+    "Estimated Delivery Date": "2024-12-02",
+    "Shipping Cost": "75.00",
+    "Delivery Status": "Pending",
+    "Payment Status": "Paid",
+    "Customer Name": "Michael Johnson",
+    "Contact Information": "michael.j@example.com, 555-987-6543",
+    "Service Status": "Pending"
+}
+[2024-12-03 15:44:15,741] root - INFO - Logging setup complete.
+[2024-12-03 15:44:15,809] root - INFO - Logging setup complete.
+[2024-12-03 15:44:15,811] root - INFO - Extracting entities from input text: "Shipment ID SH89012 tied to Order ID OR98765 was shipped via USPS from Seattle, WA to Chicago, IL on 2024-11-28. The shipment consists of 200 units of Gaming Consoles (SKU: GC789), with an estimated delivery date of 2024-12-02. The shipping cost of $75.00 has been marked Paid, and the delivery status is 'Pending.' The order was placed on 2024-11-25 by Michael Johnson, whose contact email is michael.j@example.com and phone number is 555-987-6543. Additional notes mention that the shipment requires signature upon delivery to ensure product security."
+[2024-12-03 15:44:16,828] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:44:16,828] root - INFO - Raw response from model: {
+    "Shipment ID": "SH89012",
+    "Order ID": "OR98765",
+    "Carrier": "USPS",
+    "From Location": "Seattle, WA",
+    "To Location": "Chicago, IL",
+    "Shipment Date": "2024-11-28",
+    "Product Description": "Gaming Consoles",
+    "Quantity": 200,
+    "SKU": "GC789",
+    "Estimated Delivery Date": "2024-12-02",
+    "Shipping Cost": 75.00,
+    "Payment Status": "Paid",
+    "Customer Name": "Michael Johnson",
+    "Contact Information": {
+        "Email": "michael.j@example.com",
+        "Phone": "555-987-6543"
+    },
+    "Service Status": "Pending"
+}
+[2024-12-03 15:44:22,560] root - INFO - Logging setup complete.
+[2024-12-03 15:44:22,650] root - INFO - Logging setup complete.
+[2024-12-03 15:44:22,659] root - INFO - Extracting entities from input text: Shipment ID SH89012 tied to Order ID OR98765 was shipped via USPS from Seattle, WA to Chicago, IL on 2024-11-28. The shipment consists of 200 units of Gaming Consoles (SKU: GC789), with an estimated delivery date of 2024-12-02. The shipping cost of $75.00 has been marked Paid, and the delivery status is 'Pending.' The order was placed on 2024-11-25 by Michael Johnson, whose contact email is michael.j@example.com and phone number is 555-987-6543. Additional notes mention that the shipment requires signature upon delivery to ensure product security.
+[2024-12-03 15:44:23,796] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:44:23,796] root - INFO - Raw response from model: {
+  "Order ID": "OR98765",
+  "Shipment ID": "SH89012",
+  "Carrier": "USPS",
+  "From Location": "Seattle, WA",
+  "To Location": "Chicago, IL",
+  "Shipment Date": "2024-11-28",
+  "Quantity": 200,
+  "Product Description": "Gaming Consoles",
+  "SKU": "GC789",
+  "Estimated Delivery Date": "2024-12-02",
+  "Shipping Cost": 75.00,
+  "Delivery Status": "Pending",
+  "Payment Status": "Paid",
+  "Customer Name": "Michael Johnson",
+  "Contact Information": {
+    "Email": "michael.j@example.com",
+    "Phone": "555-987-6543"
+  },
+  "Service Status": "Pending",
+  "Notes": "Requires signature upon delivery to ensure product security."
+[2024-12-03 15:44:23,796] root - ERROR - JSON decoding error: Expecting ',' delimiter: line 21 column 74 (char 625) - Response content: {
+  "Order ID": "OR98765",
+  "Shipment ID": "SH89012",
+  "Carrier": "USPS",
+  "From Location": "Seattle, WA",
+  "To Location": "Chicago, IL",
+  "Shipment Date": "2024-11-28",
+  "Quantity": 200,
+  "Product Description": "Gaming Consoles",
+  "SKU": "GC789",
+  "Estimated Delivery Date": "2024-12-02",
+  "Shipping Cost": 75.00,
+  "Delivery Status": "Pending",
+  "Payment Status": "Paid",
+  "Customer Name": "Michael Johnson",
+  "Contact Information": {
+    "Email": "michael.j@example.com",
+    "Phone": "555-987-6543"
+  },
+  "Service Status": "Pending",
+  "Notes": "Requires signature upon delivery to ensure product security."
+[2024-12-03 15:46:19,267] root - INFO - Logging setup complete.
+[2024-12-03 15:46:19,274] root - INFO - Extracting entities from input text: Shipment ID SH89012 tied to Order ID OR98765 was shipped via USPS from Seattle, WA to Chicago, IL on 2024-11-28. The shipment consists of 200 units of Gaming Consoles (SKU: GC789), with an estimated delivery date of 2024-12-02. The shipping cost of $75.00 has been marked Paid, and the delivery status is 'Pending.' The order was placed on 2024-11-25 by Michael Johnson, whose contact email is michael.j@example.com and phone number is 555-987-6543. Additional notes mention that the shipment requires signature upon delivery to ensure product security.
+[2024-12-03 15:46:20,429] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:46:20,429] root - INFO - Raw response from model: {
+    "Shipment ID": "SH89012",
+    "Order ID": "OR98765",
+    "Carrier": "USPS",
+    "From Location": "Seattle, WA",
+    "To Location": "Chicago, IL",
+    "Shipment Date": "2024-11-28",
+    "Quantity": 200,
+    "Product Description": "Gaming Consoles",
+    "SKU": "GC789",
+    "Estimated Delivery Date": "2024-12-02",
+    "Shipping Cost": 75.00,
+    "Payment Status": "Paid",
+    "Customer Name": "Michael Johnson",
+    "Contact Information": {
+        "Email": "michael.j@example.com",
+        "Phone": "555-987-6543"
+    },
+    "Service Status": "Pending"
+}
+[2024-12-03 15:46:27,354] root - INFO - Logging setup complete.
+[2024-12-03 15:46:27,441] root - INFO - Logging setup complete.
+[2024-12-03 15:46:27,444] root - INFO - Extracting entities from input text: 'Shipment ID SH89012 tied to Order ID OR98765 was shipped via USPS from Seattle, WA to Chicago, IL on 2024-11-28. The shipment consists of 200 units of Gaming Consoles (SKU: GC789), with an estimated delivery date of 2024-12-02. The shipping cost of $75.00 has been marked Paid, and the delivery status is 'Pending.' The order was placed on 2024-11-25 by Michael Johnson, whose contact email is michael.j@example.com and phone number is 555-987-6543. Additional notes mention that the shipment requires signature upon delivery to ensure product security.'
+[2024-12-03 15:46:28,416] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:46:28,416] root - INFO - Raw response from model: {
+    "Shipment ID": "SH89012",
+    "Order ID": "OR98765",
+    "Carrier": "USPS",
+    "From Location": "Seattle, WA",
+    "To Location": "Chicago, IL",
+    "Shipment Date": "2024-11-28",
+    "Quantity": 200,
+    "Product Description": "Gaming Consoles",
+    "SKU": "GC789",
+    "Estimated Delivery Date": "2024-12-02",
+    "Shipping Cost": 75.00,
+    "Payment Status": "Paid",
+    "Delivery Status": "Pending"
+}
+[2024-12-03 15:46:37,394] root - INFO - Logging setup complete.
+[2024-12-03 15:46:37,460] root - INFO - Logging setup complete.
+[2024-12-03 15:46:37,460] root - INFO - Extracting entities from input text: "Shipment ID SH89012 tied to Order ID OR98765 was shipped via USPS from Seattle, WA to Chicago, IL on 2024-11-28. The shipment consists of 200 units of Gaming Consoles (SKU: GC789), with an estimated delivery date of 2024-12-02. The shipping cost of $75.00 has been marked Paid, and the delivery status is 'Pending.' The order was placed on 2024-11-25 by Michael Johnson, whose contact email is michael.j@example.com and phone number is 555-987-6543. Additional notes mention that the shipment requires signature upon delivery to ensure product security."
+[2024-12-03 15:46:38,446] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:46:38,456] root - INFO - Raw response from model: {
+    "Shipment ID": "SH89012",
+    "Order ID": "OR98765",
+    "Carrier": "USPS",
+    "From Location": "Seattle, WA",
+    "To Location": "Chicago, IL",
+    "Shipment Date": "2024-11-28",
+    "Product Description": "Gaming Consoles",
+    "Quantity": 200,
+    "SKU": "GC789",
+    "Estimated Delivery Date": "2024-12-02",
+    "Shipping Cost": 75,
+    "Payment Status": "Paid",
+    "Customer Name": "Michael Johnson",
+    "Contact Information": "michael.j@example.com",
+    "Contact Information": "555-987-6543",
+    "Additional Notes": "Requires signature upon delivery to ensure product security"
+}
+[2024-12-03 15:46:45,678] root - INFO - Logging setup complete.
+[2024-12-03 15:46:46,531] root - INFO - Logging setup complete.
+[2024-12-03 15:46:46,539] root - INFO - Extracting entities from input text: "'Shipment ID SH89012 tied to Order ID OR98765 was shipped via USPS from Seattle, WA to Chicago, IL on 2024-11-28. The shipment consists of 200 units of Gaming Consoles (SKU: GC789), with an estimated delivery date of 2024-12-02. The shipping cost of $75.00 has been marked Paid, and the delivery status is 'Pending.' The order was placed on 2024-11-25 by Michael Johnson, whose contact email is michael.j@example.com and phone number is 555-987-6543. Additional notes mention that the shipment requires signature upon delivery to ensure product security."'
+[2024-12-03 15:46:47,455] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:46:47,455] root - INFO - Raw response from model: {
+"Order ID": "OR98765",
+"Shipment ID": "SH89012",
+"Carrier": "USPS",
+"From Location": "Seattle, WA",
+"To Location": "Chicago, IL",
+"Shipment Date": "2024-11-28",
+"Product Description": "Gaming Consoles",
+"Quantity": 200,
+"SKU": "GC789",
+"Estimated Delivery Date": "2024-12-02",
+"Shipping Cost": 75.00,
+"Payment Status": "Paid",
+"Customer Name": "Michael Johnson",
+"Contact Information": {"email": "michael.j@example.com", "phone": 555-987-6543}
+}
+[2024-12-03 15:46:47,455] root - ERROR - JSON decoding error: Expecting ',' delimiter: line 15 column 71 (char 435) - Response content: {
+"Order ID": "OR98765",
+"Shipment ID": "SH89012",
+"Carrier": "USPS",
+"From Location": "Seattle, WA",
+"To Location": "Chicago, IL",
+"Shipment Date": "2024-11-28",
+"Product Description": "Gaming Consoles",
+"Quantity": 200,
+"SKU": "GC789",
+"Estimated Delivery Date": "2024-12-02",
+"Shipping Cost": 75.00,
+"Payment Status": "Paid",
+"Customer Name": "Michael Johnson",
+"Contact Information": {"email": "michael.j@example.com", "phone": 555-987-6543}
+}
+[2024-12-03 15:47:01,808] root - INFO - Logging setup complete.
+[2024-12-03 15:47:01,914] root - INFO - Logging setup complete.
+[2024-12-03 15:47:01,926] root - INFO - Extracting entities from input text: "'Shipment ID SH89012 tied to Order ID OR98765 was shipped via USPS from Seattle, WA to Chicago, IL on 2024-11-28. The shipment consists of 200 units of Gaming Consoles (SKU: GC789), with an estimated delivery date of 2024-12-02. The shipping cost of $75.00 has been marked Paid, and the delivery status is 'Pending.' The order was placed on 2024-11-25 by Michael Johnson, whose contact email is michael.j@example.com and phone number is 555-987-6543. Additional notes mention that the shipment requires signature upon delivery to ensure product security.'"
+[2024-12-03 15:47:03,231] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:47:03,237] root - INFO - Raw response from model: {
+  "Order ID": "OR98765",
+  "Shipment ID": "SH89012",
+  "Carrier": "USPS",
+  "From Location": "Seattle, WA",
+  "To Location": "Chicago, IL",
+  "Shipment Date": "2024-11-28",
+  "Quantity": 200,
+  "Product Description": "Gaming Consoles",
+  "SKU": "GC789",
+  "Estimated Delivery Date": "2024-12-02",
+  "Shipping Cost": 75.00,
+  "Delivery Status": "Pending",
+  "Customer Name": "Michael Johnson",
+  "Contact Information": "michael.j@example.com, 555-987-6543"
+}
+[2024-12-03 15:47:08,675] root - INFO - Logging setup complete.
+[2024-12-03 15:47:08,684] root - INFO - Extracting entities from input text: "'Shipment ID SH89012 tied to Order ID OR98765 was shipped via USPS from Seattle, WA to Chicago, IL on 2024-11-28. The shipment consists of 200 units of Gaming Consoles (SKU: GC789), with an estimated delivery date of 2024-12-02. The shipping cost of $75.00 has been marked Paid, and the delivery status is 'Pending.' The order was placed on 2024-11-25 by Michael Johnson, whose contact email is michael.j@example.com and phone number is 555-987-6543. Additional notes mention that the shipment requires signature upon delivery to ensure product security.'"
+[2024-12-03 15:47:09,667] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:47:09,670] root - INFO - Raw response from model: {
+    "Shipment ID": "SH89012",
+    "Order ID": "OR98765",
+    "Carrier": "USPS",
+    "From Location": "Seattle, WA",
+    "To Location": "Chicago, IL",
+    "Shipment Date": "2024-11-28",
+    "Quantity": 200,
+    "Product Description": "Gaming Consoles",
+    "SKU": "GC789",
+    "Estimated Delivery Date": "2024-12-02",
+    "Shipping Cost": 75.0,
+    "Delivery Status": "Pending",
+    "Customer Name": "Michael Johnson",
+    "Contact Information": "michael.j@example.com",
+    "Phone Number": "555-987-6543"
+}
+[2024-12-03 15:47:11,765] root - INFO - Logging setup complete.
+[2024-12-03 15:47:11,773] root - INFO - Extracting entities from input text: "'Shipment ID SH89012 tied to Order ID OR98765 was shipped via USPS from Seattle, WA to Chicago, IL on 2024-11-28. The shipment consists of 200 units of Gaming Consoles (SKU: GC789), with an estimated delivery date of 2024-12-02. The shipping cost of $75.00 has been marked Paid, and the delivery status is 'Pending.' The order was placed on 2024-11-25 by Michael Johnson, whose contact email is michael.j@example.com and phone number is 555-987-6543. Additional notes mention that the shipment requires signature upon delivery to ensure product security.'"
+[2024-12-03 15:47:13,269] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:47:13,271] root - INFO - Raw response from model: {
+    "Shipment ID": "SH89012",
+    "Order ID": "OR98765",
+    "Carrier": "USPS",
+    "From Location": "Seattle, WA",
+    "To Location": "Chicago, IL",
+    "Shipment Date": "2024-11-28",
+    "Product Description": "Gaming Consoles",
+    "Quantity": 200,
+    "SKU": "GC789",
+    "Estimated Delivery Date": "2024-12-02",
+    "Shipping Cost": 75,
+    "Payment Status": "Paid",
+    "Customer Name": "Michael Johnson",
+    "Contact Information": {
+        "Email": "michael.j@example.com",
+        "Phone": "555-987-6543"
+    },
+    "Service Status": "Pending"
+}
+[2024-12-03 15:47:24,996] root - INFO - Logging setup complete.
+[2024-12-03 15:47:25,062] root - INFO - Logging setup complete.
+[2024-12-03 15:47:25,065] root - INFO - Extracting entities from input text: "Shipment ID SH89012 tied to Order ID OR98765 was shipped via USPS from Seattle, WA to Chicago, IL on 2024-11-28. The shipment consists of 200 units of Gaming Consoles (SKU: GC789), with an estimated delivery date of 2024-12-02. The shipping cost of $75.00 has been marked Paid, and the delivery status is 'Pending.' The order was placed on 2024-11-25 by Michael Johnson, whose contact email is michael.j@example.com and phone number is 555-987-6543. Additional notes mention that the shipment requires signature upon delivery to ensure product security."
+[2024-12-03 15:47:26,250] httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2024-12-03 15:47:26,250] root - INFO - Raw response from model: {
+    "Shipment ID": "SH89012",
+    "Order ID": "OR98765",
+    "Carrier": "USPS",
+    "From Location": "Seattle, WA",
+    "To Location": "Chicago, IL",
+    "Shipment Date": "2024-11-28",
+    "Product Description": "Gaming Consoles",
+    "Quantity": "200",
+    "SKU": "GC789",
+    "Estimated Delivery Date": "2024-12-02",
+    "Shipping Cost": "75.00",
+    "Delivery Status": "Pending",
+    "Customer Name": "Michael Johnson",
+    "Contact Information": "michael.j@example.com",
+    "Phone Number": "555-987-6543"
+}
+[2024-12-03 20:08:28,989] root - INFO - Logging setup complete.
+[2024-12-04 14:16:34,234] root - INFO - Logging setup complete.
+[2024-12-04 14:16:34,238] root - INFO - Logging setup complete.
+[2024-12-04 14:16:34,445] root - INFO - Generating diverse example for sentence type: short
+[2024-12-04 14:16:34,447] root - INFO - Generating diverse example for sentence type: intermediate
+[2024-12-04 14:16:34,448] root - INFO - Generating diverse example for sentence type: long
+[2024-12-04 14:16:34,450] root - INFO - Generating diverse example for sentence type: very_long
+[2024-12-04 14:16:34,454] root - INFO - 4 NER examples generated and saved to 'data&prompt\few_shot_examples.json'.
+[2024-12-04 14:16:34,455] root - INFO - PromptFormatter initialized with examples file path: data&prompt\few_shot_examples.json
+[2024-12-04 14:16:34,471] root - INFO - Loaded 4 examples from data&prompt\few_shot_examples.json.
+[2024-12-04 14:16:34,473] root - INFO - Prompt formatted successfully.
+[2024-12-04 14:16:34,476] root - INFO - Prompt template saved to 'data&prompt\prompt_template.txt'.
+[2024-12-04 14:16:51,505] root - INFO - Logging setup complete.
+[2024-12-04 14:17:18,775] root - INFO - Logging setup complete.
